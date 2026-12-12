@@ -1,6 +1,6 @@
 const scope = self.registration.scope
 const prefix = 'suishouji:' + encodeURIComponent(scope) + ':'
-const cacheName = prefix + 'invite-4ef81081c7f90ad9'
+const cacheName = prefix + 'invite-8335dee62a38769c'
 // Cache the canonical start URL directly. A cached HTTP redirect to the root
 // cannot be used for offline navigation with redirect mode "manual".
 const urls = ["index.html","manifest.webmanifest","touch.png","icon-192.png","icon-512.png","yarn.svg"]
